@@ -28,3 +28,11 @@ run them as a read-only check; check `git status` afterwards.
 - OG images: `npm run generate-og` (satori + sharp).
 
 There is no unit-test suite; validation = lint + a clean production build.
+
+## Commits and PR titles
+
+Conventional-commit style, lowercase after the colon, with scopes where
+natural — e.g. `chore(deps): update dependency globals to v17.15.1`. PR
+titles use the same style (not sentence case); a single-commit PR keeps
+its commit's title. Commit messages reference the PR or issue number in
+parentheses when one exists (`(#541)`).
